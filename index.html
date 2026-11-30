@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proof of Wins | MakHudge Trades</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#FBF8EF;color:#1c1c1c;font-family:'Caveat',cursive;font-size:24px;line-height:1.15}
+  .wrap{max-width:900px;margin:0 auto;padding:32px 20px 48px;display:flex;flex-direction:column;gap:34px}
+  header{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+  h1{font-size:clamp(44px,8vw,64px);line-height:.95}
+  h2{font-size:34px;line-height:1;margin-bottom:4px}
+  .sub{margin-bottom:14px;color:#4a4a45}
+  .brand{text-align:right;font-size:26px;font-weight:700}
+  .brand .name{font-size:36px}
+  .hl{padding:0 6px;border-radius:5px;background:#FFE7A0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  .hl.g{background:#C9EDD3}
+
+  /* image grid: each slot is a dashed box; the image sits on top of it */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px;list-style:none}
+  @media (max-width:520px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.slot{font-size:20px}}
+  .slot{position:relative;aspect-ratio:1/2;border:3px dashed #6b6558;border-radius:10px;background:#fff9e6;
+        display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;color:#6b6558;font-size:26px;font-weight:700}
+  .slot:nth-child(odd){transform:rotate(-1deg)}
+  .slot:nth-child(even){transform:rotate(1deg)}
+  .slot a{position:absolute;inset:0;display:block}
+  .slot img{width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:7px;display:block}
+  .slot a:focus-visible{outline:3px solid #1d7fc4;outline-offset:3px;border-radius:8px}
+  .slot.filled{border-style:solid;border-color:#1c1c1c;background:#F1ECDD;padding:0}
+
+  /* refresh button */
+  .refresh-row{display:flex;justify-content:flex-end}
+  .refresh{font-family:inherit;font-size:24px;font-weight:700;color:#1c1c1c;background:#FFC766;border:2.5px solid #1c1c1c;border-radius:10px;
+           padding:6px 18px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;box-shadow:3px 3px 0 #1c1c1c;animation:pulse 1.8s ease-in-out infinite}
+  .refresh:hover{background:#ffb938}
+  .refresh:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #1c1c1c}
+  .refresh:focus-visible{outline:3px solid #1d7fc4;outline-offset:3px}
+  .refresh svg{width:22px;height:22px;transition:transform .5s}
+  .refresh:hover svg{transform:rotate(360deg)}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+  @media (prefers-reduced-motion:reduce){.refresh{animation:none}.refresh svg{transition:none}}
+
+  .note{font-family:'Inter',sans-serif;font-size:13px;line-height:1.5;color:#4a4a45}
+  .stamp{display:inline-block;border:3px solid #E0453A;border-radius:50% 45% 55% 50%;padding:0 12px;transform:rotate(-1.5deg);font-weight:700;font-family:'Caveat',cursive;font-size:22px;color:#1c1c1c}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Proof of Wins.<br>Real trades, real record.</h1>
+    <div class="brand"><span class="hl">Member results</span><br><span class="name">MakHudge Trades</span></div>
+  </header>
+
+  <div class="refresh-row">
+    <button type="button" class="refresh" onclick="location.reload()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4v5h-5"/></svg>
+      Refresh for new results
+    </button>
+  </div>
+
+  <!-- SECTION 1 -->
+  <section aria-labelledby="s1">
+    <h2 id="s1">Recent <span class="hl g">wins</span></h2>
+    <p class="sub">Screenshots of our latest closed trades.</p>
+    <ul class="grid">
+      <li class="slot filled"><a href="images/proof-01.jpg" target="_blank" rel="noopener"><img src="images/proof-01.jpg" alt="Winning trade screenshot 1" loading="lazy"></a></li>
+      <li class="slot filled"><a href="images/proof-02.jpg" target="_blank" rel="noopener"><img src="images/proof-02.jpg" alt="Winning trade screenshot 2" loading="lazy"></a></li>
+      <li class="slot filled"><a href="images/proof-03.jpg" target="_blank" rel="noopener"><img src="images/proof-03.jpg" alt="Winning trade screenshot 3" loading="lazy"></a></li>
+      <li class="slot filled"><a href="images/proof-04.jpg" target="_blank" rel="noopener"><img src="images/proof-04.jpg" alt="Winning trade screenshot 4" loading="lazy"></a></li>
+    </ul>
+  </section>
+
+  <!-- SECTION 2 -->
+  <section aria-labelledby="s2">
+    <h2 id="s2">Weekly <span class="hl">reviews</span></h2>
+    <p class="sub">Our weekly results, wins and losses together.</p>
+    <ul class="grid">
+      <li class="slot filled"><a href="images/proof-05.jpg" target="_blank" rel="noopener"><img src="images/proof-05.jpg" alt="Weekly review screenshot 1" loading="lazy"></a></li>
+      <li class="slot filled"><a href="images/proof-06.jpg" target="_blank" rel="noopener"><img src="images/proof-06.jpg" alt="Weekly review screenshot 2" loading="lazy"></a></li>
+      <li class="slot filled"><a href="images/proof-07.jpg" target="_blank" rel="noopener"><img src="images/proof-07.jpg" alt="Weekly review screenshot 3" loading="lazy"></a></li>
+      <li class="slot filled"><a href="images/proof-08.jpg" target="_blank" rel="noopener"><img src="images/proof-08.jpg" alt="Weekly review screenshot 4" loading="lazy"></a></li>
+    </ul>
+  </section>
+
+  <!-- SECTION 3 -->
+  <section aria-labelledby="s3">
+    <h2 id="s3">Member <span class="hl g">results</span></h2>
+    <p class="sub">Messages and screenshots from our members.</p>
+    <ul class="grid">
+      <li class="slot filled"><a href="images/proof-09.jpg" target="_blank" rel="noopener"><img src="images/proof-09.jpg" alt="Member result screenshot 1" loading="lazy"></a></li>
+      <li class="slot filled"><a href="images/proof-10.jpg" target="_blank" rel="noopener"><img src="images/proof-10.jpg" alt="Member result screenshot 2" loading="lazy"></a></li>
+      <li class="slot filled"><a href="images/proof-11.jpg" target="_blank" rel="noopener"><img src="images/proof-11.jpg" alt="Member result screenshot 3" loading="lazy"></a></li>
+    </ul>
+  </section>
+
+  <p class="note">
+    <span class="stamp">No guaranteed returns</span>
+    Trading involves risk and you can lose money. Past results do not guarantee future returns. Nothing here is personalised financial advice.
+  </p>
+</div>
+</body>
+</html>
